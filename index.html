@@ -467,7 +467,7 @@
 
     <div class="reddit">
       <h4>Hear From Real People</h4>
-      <p class="q">See what people who've actually made this call say about it. Opens a Reddit search in a new tab, so your report stays right here.</p>
+      <p class="q">See what people who've actually made this call say about it. Opens a Reddit search in a new tab, so your report stays right here. Reddit may ask you to sign in or create a free account to see all the results.</p>
       <a class="rbtn" id="redditLink" href="https://www.reddit.com/" target="_blank" rel="noopener">Search Reddit for This Call &#8599;</a>
       <p class="fine2">Real opinions from real people, not checked by Learn...Wow! Every situation is different, so take what fits and leave the rest.</p>
     </div>
@@ -482,7 +482,6 @@
           <a class="kb" href="https://nusparklearnwow.com/debate-me/" target="_top">Go to Debate Me</a>
         </div>
         <div class="kcard" id="kBuyer">
-          <span class="tag">GOOD NEXT STEP</span>
           <span class="ki">🛒</span>
           <span class="kt">The Buyer's Guide</span>
           <span class="kd">Decided to buy? Learn what to look for before you spend: the features that matter, the red flags and the questions to ask.</span>
@@ -729,7 +728,6 @@
     var names = (j.options || []).map(function(o){ return strip(o.name); }).filter(Boolean);
     var rq = names.length === 2 ? names[0] + " vs " + names[1] : (names[0] || strip(call.a));
     $("redditLink").href = "https://www.reddit.com/search/?q=" + encodeURIComponent(rq);
-    $("kBuyer").classList.toggle("hot", !!j.is_purchase);
     $("expandBtn").textContent = expanded ? "Standard Report" : "Expand Report";
     $("fuList").innerHTML = ""; $("fuQ").value = ""; $("copied").textContent = "";
     show("results"); scrollTo("results");
